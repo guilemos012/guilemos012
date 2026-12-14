@@ -1,42 +1,23 @@
-<h1 align="left">Hey 👋 What's up?</h1>
+# Hi, I'm Guilherme Lemos 👋
 
-###
+I'm a Computer Science student at the Federal University of Rio de Janeiro (UFRJ) with experience in DevOps, IT automation, and backend development. I'm especially interested in data science and AI.
 
-<p align="left">My name is Guilherme and I'm a student, from Federal University of Rio de Janeiro</p>
+## What I've worked on
 
-###
+- **DevOps and automation** — Automated infrastructure routines with scripts and Rundeck, maintained GitHub Actions runners, and provisioned resources with Terraform. I also supported Azure and Kubernetes environments.
+- **Backend development** — Built REST APIs and integrations with TypeScript, Flask, and AWS serverless services. I also built Langflow agents to automate internal workflows.
+- **Data science** — Explored and visualized data with pandas and Matplotlib and helped build predictive models with scikit-learn.
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/guilherme-lemos-oliveira/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://t.me/guilemos012" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="52" height="40" alt="telegram logo"  />
-  </a>
-</div>
+## Tech stack
 
-###
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, TypeScript, SQL, Bash |
+| Backend and databases | Node.js, Express, Flask, Prisma, PostgreSQL, MySQL |
+| Cloud and DevOps | Azure, Kubernetes, Terraform, GitHub Actions, AWS Lambda, API Gateway |
+| Workflow automation | Rundeck, Langflow |
+| Data analysis and machine learning | pandas, Matplotlib, scikit-learn |
 
-<h2 align="left">About me</h2>
+## Contact
 
-###
-
-<p align="left">✨ Creating bugs since 2023<br>📚 I'm currently working as a Trainee at Analytica UFRJ<br>🎯 Goals: be the best dev as possible :)</p>
-
-###
-
-<h2 align="left">I code with</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-</div>
-
-###
+[LinkedIn](https://www.linkedin.com/in/guilherme-lemos-oliveira/)
